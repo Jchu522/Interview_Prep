@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interview practice</title>
+<link rel="stylesheet" href="/vendor/codemirror.min.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#/" id="nav-problems">Problems</a>
+    <a href="#/interviews" id="nav-interviews">AI interviews</a>
+    <a href="#/webapps" id="nav-webapps">Web apps</a>
+  </nav>
+  <span id="usage" title="Your plan's usage, shared with Claude Code"></span>
+  <button id="theme" class="quiet"></button>
+</header>
+
+<main id="home" hidden>
+  <div class="home-main">
+  <h1>Problems</h1>
+  <p class="lead">The NeetCode 250, in order, plus any you add.</p>
+  <section id="due" hidden><h2>Due for review</h2><ul class="problems" id="due-list"></ul></section>
+  <div class="filters">
+    <input id="search" type="search" placeholder="Search problems" aria-label="Search problems">
+    <select id="difficulty" aria-label="Difficulty">
+      <option value="">All difficulties</option><option>Easy</option><option>Medium</option><option>Hard</option>
+    </select>
+    <label><input id="unsolved" type="checkbox"> Unsolved only</label>
+    <button id="open-import">Add a problem</button>
+  </div>
+  <div id="topics"></div>
+  </div>
+  <aside class="card" aria-label="Your progress">
+    <div id="ring"><div><strong id="solved-count"></strong><span id="progress-line"></span></div></div>
+    <div id="levels"></div>
+  </aside>
+</main>
+
+<main id="interviews" hidden>
+  <h1>AI interviews</h1>
+  <p class="lead">Timed exercises that grow in phases, like a real interview. An AI assistant can help you code if you want, asks about your code after each phase, and scores you at the end.</p>
+  <div class="filters"><label><input id="only-api" type="checkbox"> API integration only</label></div>
+  <ul class="problems" id="interview-list"></ul>
+</main>
+
+<main id="webapps" hidden>
+  <h1>Web apps</h1>
+  <p class="lead">Build small apps that use real, free APIs. You write a Python API and the page that calls it, run them for real, and get checked at each step.</p>
+  <div id="project-list"></div>
+  <h2>Free APIs</h2>
+  <p class="lead">None of these need an account or a key. Open one, change the address and see what comes back.</p>
+  <div id="api-list"></div>
+</main>
+
+<main id="work" hidden>
+  <section id="statement" aria-label="Problem"></section>
+  <section id="coding" aria-label="Code">
+    <div class="tabs" id="file-tabs" role="group" aria-label="Files" hidden>
+      <button type="button" id="file-app">app.py</button><button type="button" id="file-page">page.html</button>
+    </div>
+    <div id="editor"></div>
+    <div class="bar">
+      <button id="reset" class="quiet">Reset code</button>
+      <span id="saved" role="status"></span>
+      <button id="complexity" title="The AI tutor works out the time and space complexity of your code">Check complexity</button>
+      <button id="run" title="Ctrl+Enter">Run examples</button>
+      <button id="submit" class="primary" title="Ctrl+Shift+Enter">Submit</button>
+    </div>
+    <div class="tabs" id="pane-tabs" role="group" aria-label="Output" hidden>
+      <button type="button" id="pane-results">Checks</button><button type="button" id="pane-preview">App</button><button type="button" id="pane-log">Log</button>
+    </div>
+    <div id="preview" hidden></div>
+    <div id="log" hidden></div>
+    <div id="results" aria-live="polite"><p class="muted">Run the examples with Ctrl+Enter. Submit with Ctrl+Shift+Enter to check every test.</p></div>
+  </section>
+  <section id="tutor" aria-label="AI tutor">
+    <div class="tutor-top">
+      <h2 id="assistant-title" hidden>AI assistant</h2>
+      <select id="mode" aria-label="Help style">
+        <option value="hints">Hints</option>
+        <option value="interview">Interviewer</option>
+        <option value="explain">Direct explanation</option>
+      </select>
+      <select id="model" aria-label="Model" title="Bigger models are slower and use up a plan's limit faster"></select>
+      <button id="clear" class="quiet">Clear chat</button>
+    </div>
+    <div id="chat"></div>
+    <div id="quick"></div>
+    <form id="ask">
+      <textarea id="message" rows="2" placeholder="Ask about this problem" aria-label="Message to the AI tutor"></textarea>
+      <button class="primary" id="send">Send</button>
+    </form>
+  </section>
+</main>
+
+<dialog id="import">
+  <form id="import-form">
+    <h2>Add a problem</h2>
+    <p>Paste a problem's text, or type the name of a well-known one. The AI tutor writes the starter code, tests and a solution, and the app runs that solution on this computer to check them.</p>
+    <textarea id="import-text" rows="10" aria-label="Problem text"></textarea>
+    <p id="import-status" role="status"></p>
+    <div class="bar">
+      <button type="button" id="import-cancel">Cancel</button>
+      <button class="primary" id="import-go">Add problem</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="/vendor/codemirror.min.js"></script>
+<script src="/vendor/python.min.js"></script>
+<script src="/vendor/matchbrackets.min.js"></script>
+<script src="/vendor/closebrackets.min.js"></script>
+<script src="/vendor/comment.min.js"></script>
+<script src="/app.js"></script>
+<script src="/interview.js"></script>
+<script src="/webapp.js"></script>
+</body>
+</html>

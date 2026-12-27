@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+bank/*.json linguist-generated
+static/vendor/** linguist-vendored

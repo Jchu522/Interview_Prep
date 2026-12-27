@@ -1,0 +1,198 @@
+{
+"majority-element": [
+  {"args": [[1, 1, 1, 2, 2, 2, 2]], "expected": 2},
+  {"args": [[2, 1, 1]], "expected": 1},
+  {"args": [[6, 5, 5]], "expected": 5},
+  {"args": [[1, 2, 1, 3, 1]], "expected": 1}],
+"longest-consecutive-sequence": [
+  {"args": [[1, 3, 4, 5]], "expected": 3},
+  {"args": [[9, 1, 4, 7, 3, -1, 0, 5, 8, -1, 6]], "expected": 7}],
+"permutation-in-string": [
+  {"args": ["ab", "acbab"], "expected": true},
+  {"args": ["abc", "ccccbbbbaaaa"], "expected": false},
+  {"args": ["aab", "abcaba"], "expected": true},
+  {"args": ["hello", "ooolleoooleh"], "expected": false},
+  {"args": ["ab", "cba"], "expected": true}],
+"search-in-rotated-sorted-array-ii": [
+  {"args": [[3, 1, 1], 3], "expected": true},
+  {"args": [[1, 3, 1, 1], 3], "expected": true},
+  {"args": [[1, 1, 3, 1], 3], "expected": true},
+  {"args": [[5, 1, 3], 3], "expected": true},
+  {"args": [[6, 7, 1, 2, 3, 4, 5], 6], "expected": true},
+  {"args": [[2, 2, 2, 0, 2, 2], 0], "expected": true},
+  {"args": [[4, 5, 6, 7, 0, 1, 2], 2], "expected": true},
+  {"args": [[6, 7, 1, 2, 3, 4, 5], 3], "expected": true},
+  {"args": [[3, 4, 5, 1, 2], 4], "expected": true},
+  {"args": [[1, 2, 3, 1], 3], "expected": true}],
+"find-in-mountain-array": [
+  {"args": [1, [1, 3, 1]], "expected": 0},
+  {"args": [2, [1, 2, 3, 4, 2]], "expected": 1},
+  {"args": [3, [1, 3, 2]], "expected": 1},
+  {"args": [0, [2, 3, 1]], "expected": -1}],
+"lowest-common-ancestor-of-a-binary-search-tree": [
+  {"args": [[6, 2, 8, 0, 4, 7, 9, null, null, 3, 5], 7, 9], "expected": 8},
+  {"args": [[6, 2, 8, 0, 4, 7, 9, null, null, 3, 5], 0, 5], "expected": 2},
+  {"args": [[6, 2, 8, 0, 4, 7, 9, null, null, 3, 5], 9, 8], "expected": 8},
+  {"args": [[3, 1, 5, 0, 2, 4, 6], 4, 6], "expected": 5}],
+"binary-tree-maximum-path-sum": [
+  {"args": [[5, 4, 8, 11, null, 13, 4, 7, 2, null, null, null, 1]], "expected": 48},
+  {"args": [[-1, -2, 10, -6, null, -3, -6]], "expected": 10},
+  {"args": [[1, -2, 3]], "expected": 4}],
+"number-of-islands": [
+  {"args": [[["1", "1", "1", "1", "1"], ["0", "0", "0", "0", "1"], ["1", "1", "1", "0", "1"], ["1", "0", "0", "0", "1"], ["1", "1", "1", "1", "1"]]], "expected": 1},
+  {"args": [[["1", "1", "1", "1", "1"], ["1", "0", "0", "0", "0"], ["1", "0", "1", "1", "1"], ["1", "0", "0", "0", "1"], ["1", "1", "1", "1", "1"]]], "expected": 1}],
+"max-area-of-island": [
+  {"args": [[[1, 1, 1, 1, 1], [0, 0, 0, 0, 1], [1, 1, 1, 0, 1], [1, 0, 0, 0, 1], [1, 1, 1, 1, 1]]], "expected": 17},
+  {"args": [[[1, 1, 1, 1, 1], [1, 0, 0, 0, 0], [1, 0, 1, 1, 1], [1, 0, 0, 0, 1], [1, 1, 1, 1, 1]]], "expected": 17},
+  {"args": [[[0, 1], [1, 1]]], "expected": 3},
+  {"args": [[[0, 0, 1], [0, 1, 1], [1, 1, 0]]], "expected": 5}],
+"island-perimeter": [
+  {"args": [[[1, 1, 1], [1, 0, 0], [1, 1, 1]]], "expected": 16},
+  {"args": [[[0, 1, 0], [1, 1, 1], [0, 1, 0]]], "expected": 12}],
+"rotting-oranges": [
+  {"args": [[[2, 1, 1, 1, 1], [0, 0, 0, 0, 1], [1, 1, 1, 0, 1], [1, 0, 0, 0, 1], [1, 1, 1, 1, 1]]], "expected": 16},
+  {"args": [[[1, 1, 1, 1, 2], [1, 0, 0, 0, 0], [1, 0, 1, 1, 1], [1, 0, 0, 0, 1], [1, 1, 1, 1, 1]]], "expected": 16},
+  {"args": [[[1, 1, 1], [1, 2, 1], [1, 1, 1]]], "expected": 2}],
+"surrounded-regions": [
+  {"args": [[["X", "X", "X", "X", "X", "X", "X"], ["X", "O", "O", "O", "O", "O", "X"], ["X", "X", "X", "X", "X", "O", "X"], ["X", "O", "O", "O", "X", "O", "X"], ["X", "O", "X", "X", "X", "O", "X"], ["O", "O", "O", "O", "O", "O", "X"], ["X", "X", "X", "X", "X", "X", "X"]]], "expected": [["X", "X", "X", "X", "X", "X", "X"], ["X", "O", "O", "O", "O", "O", "X"], ["X", "X", "X", "X", "X", "O", "X"], ["X", "O", "O", "O", "X", "O", "X"], ["X", "O", "X", "X", "X", "O", "X"], ["O", "O", "O", "O", "O", "O", "X"], ["X", "X", "X", "X", "X", "X", "X"]]},
+  {"args": [[["X", "X", "X", "X", "X", "X", "X"], ["X", "O", "O", "O", "O", "O", "X"], ["X", "O", "X", "X", "X", "X", "X"], ["X", "O", "X", "O", "O", "O", "X"], ["X", "O", "X", "X", "X", "O", "X"], ["X", "O", "O", "O", "O", "O", "O"], ["X", "X", "X", "X", "X", "X", "X"]]], "expected": [["X", "X", "X", "X", "X", "X", "X"], ["X", "O", "O", "O", "O", "O", "X"], ["X", "O", "X", "X", "X", "X", "X"], ["X", "O", "X", "O", "O", "O", "X"], ["X", "O", "X", "X", "X", "O", "X"], ["X", "O", "O", "O", "O", "O", "O"], ["X", "X", "X", "X", "X", "X", "X"]]},
+  {"args": [[["X", "X", "X", "X", "X"], ["X", "O", "O", "O", "X"], ["X", "O", "X", "O", "X"], ["X", "O", "O", "O", "X"], ["X", "X", "X", "X", "X"]]], "expected": [["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"]]},
+  {"args": [[["X", "X", "O", "X", "X"], ["X", "X", "O", "X", "X"], ["O", "O", "O", "O", "O"], ["X", "X", "O", "X", "X"], ["X", "X", "O", "X", "X"]]], "expected": [["X", "X", "O", "X", "X"], ["X", "X", "O", "X", "X"], ["O", "O", "O", "O", "O"], ["X", "X", "O", "X", "X"], ["X", "X", "O", "X", "X"]]},
+  {"args": [[["X", "X", "X", "O", "X"], ["X", "X", "O", "O", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"]]], "expected": [["X", "X", "X", "O", "X"], ["X", "X", "O", "O", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"]]},
+  {"args": [[["X", "O", "X", "X", "X"], ["X", "O", "O", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"]]], "expected": [["X", "O", "X", "X", "X"], ["X", "O", "O", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"]]},
+  {"args": [[["X", "X", "X", "X", "X"], ["X", "O", "X", "X", "X"], ["O", "O", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"]]], "expected": [["X", "X", "X", "X", "X"], ["X", "O", "X", "X", "X"], ["O", "O", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"]]},
+  {"args": [[["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["O", "O", "X", "X", "X"], ["X", "O", "X", "X", "X"], ["X", "X", "X", "X", "X"]]], "expected": [["X", "X", "X", "X", "X"], ["X", "X", "X", "X", "X"], ["O", "O", "X", "X", "X"], ["X", "O", "X", "X", "X"], ["X", "X", "X", "X", "X"]]}],
+"word-search": [
+  {"args": [[["a", "b", "c"], ["h", "i", "d"], ["g", "f", "e"]], "abcdefghi"], "expected": true},
+  {"args": [[["a", "b", "c"], ["h", "i", "d"], ["g", "f", "e"]], "ihgfedcba"], "expected": true},
+  {"args": [[["a", "b", "c"], ["h", "i", "d"], ["g", "f", "e"]], "cbahgfed"], "expected": true},
+  {"args": [[["a", "b", "c"], ["h", "i", "d"], ["g", "f", "e"]], "aia"], "expected": false},
+  {"args": [[["a", "b", "c"], ["h", "i", "d"], ["g", "f", "e"]], "cde"], "expected": true},
+  {"args": [[["a", "b", "c"], ["h", "i", "d"], ["g", "f", "e"]], "gha"], "expected": true}],
+"swim-in-rising-water": [
+  {"args": [[[8, 1, 2], [3, 0, 4], [5, 6, 7]]], "expected": 8},
+  {"args": [[[0, 1, 2], [8, 7, 3], [6, 5, 4]]], "expected": 4},
+  {"args": [[[0, 8, 7], [1, 2, 3], [6, 5, 4]]], "expected": 4},
+  {"args": [[[0, 17, 10, 11, 12], [1, 18, 9, 21, 13], [2, 19, 8, 22, 14], [3, 20, 7, 23, 15], [4, 5, 6, 24, 16]]], "expected": 16},
+  {"args": [[[0, 1, 2, 3, 4], [17, 18, 19, 20, 5], [10, 9, 8, 7, 6], [11, 21, 22, 23, 24], [12, 13, 14, 15, 16]]], "expected": 16},
+  {"args": [[[0, 2], [3, 1]]], "expected": 2},
+  {"args": [[[0, 15, 8, 9, 10], [1, 16, 7, 17, 11], [2, 18, 6, 19, 12], [3, 4, 5, 20, 13], [21, 22, 23, 24, 14]]], "expected": 14},
+  {"args": [[[0, 1, 2, 3, 21], [15, 16, 18, 4, 22], [8, 7, 6, 5, 23], [9, 17, 19, 20, 24], [10, 11, 12, 13, 14]]], "expected": 14},
+  {"args": [[[0, 11, 12, 13, 14], [1, 15, 5, 6, 7], [2, 3, 4, 16, 8], [17, 18, 19, 20, 9], [21, 22, 23, 24, 10]]], "expected": 10},
+  {"args": [[[0, 1, 2, 17, 21], [11, 15, 3, 18, 22], [12, 5, 4, 19, 23], [13, 6, 16, 20, 24], [14, 7, 8, 9, 10]]], "expected": 10}],
+"stone-game-iii": [
+  {"args": [[1, 2, 3, -1, -2, -3, 7]], "expected": "Alice"},
+  {"args": [[-1, -2, -3]], "expected": "Tie"},
+  {"args": [[2, 3, -4, 5, -1]], "expected": "Alice"},
+  {"args": [[-3, 1, 1, -5, 4]], "expected": "Tie"}],
+"gas-station": [
+  {"args": [[5, 1, 2, 3, 4], [4, 4, 1, 5, 1]], "expected": 4},
+  {"args": [[1, 1, 5, 1], [2, 2, 1, 3]], "expected": 2}],
+"meeting-rooms": [
+  {"args": [[[1, 5], [4, 6], [10, 11]]], "expected": false},
+  {"args": [[[1, 2], [3, 9], [8, 10]]], "expected": false},
+  {"args": [[[8, 9], [1, 4], [3, 5]]], "expected": false}],
+"meeting-rooms-iii": [
+  {"args": [2, [[0, 10], [1, 11], [2, 3], [3, 4], [12, 13]]], "expected": 0},
+  {"args": [4, [[18, 19], [3, 12], [17, 19], [2, 13], [7, 10]]], "expected": 0},
+  {"args": [2, [[0, 5], [1, 2], [2, 9], [5, 6], [6, 7]]], "expected": 0},
+  {"args": [2, [[0, 4], [1, 9], [2, 5], [3, 4], [7, 8], [8, 9]]], "expected": 0},
+  {"args": [2, [[1, 5], [2, 3], [5, 6]]], "expected": 0},
+  {"args": [2, [[0, 10], [2, 5], [3, 6], [4, 9]]], "expected": 1}],
+"powx-n": [
+  {"args": [0.5, -3], "expected": 8.0},
+  {"args": [-2.0, 3], "expected": -8.0},
+  {"args": [3.0, 1], "expected": 3.0},
+  {"args": [2.0, -1], "expected": 0.5}],
+"split-array-largest-sum": [
+  {"args": [[5, 5, 5, 5], 2], "expected": 10},
+  {"args": [[1, 2, 3, 4, 5], 5], "expected": 5}],
+"sqrtx": [
+  {"args": [2], "expected": 1},
+  {"args": [3], "expected": 1},
+  {"args": [9], "expected": 3},
+  {"args": [15], "expected": 3},
+  {"args": [16], "expected": 4}],
+"longest-common-prefix": [
+  {"args": [["abc", "abd"]], "expected": "ab"},
+  {"args": [["c", "acc", "ccc"]], "expected": ""},
+  {"args": [["xab", "xac", "xa"]], "expected": "xa"},
+  {"args": [["ab", "ac"]], "expected": "a"},
+  {"args": [["flower", "fly", "flat"]], "expected": "fl"}],
+"valid-palindrome-ii": [
+  {"args": ["eccer"], "expected": true},
+  {"args": ["tebbem"], "expected": false},
+  {"args": ["ebcbbececabbacecbbcbe"], "expected": true},
+  {"args": ["ab"], "expected": true},
+  {"args": ["abcda"], "expected": false},
+  {"args": ["lcupuufxoohdfpgjdmysgvhmvffcnqxjjxqncffvmhvgsymdjgpfdhooxfuupucul"], "expected": true}],
+"container-with-most-water": [
+  {"args": [[2, 3, 4, 5, 18, 17, 6]], "expected": 17},
+  {"args": [[1, 3, 2, 5, 25, 24, 5]], "expected": 24},
+  {"args": [[1, 2, 4, 3]], "expected": 4}],
+"longest-repeating-character-replacement": [
+  {"args": ["AAABBC", 2], "expected": 5},
+  {"args": ["BAAA", 0], "expected": 3},
+  {"args": ["ABBB", 2], "expected": 4},
+  {"args": ["ABCCCDC", 1], "expected": 5},
+  {"args": ["ABAA", 0], "expected": 2},
+  {"args": ["ABAA", 0], "expected": 2}],
+"task-scheduler": [
+  {"args": [["A", "A", "A", "B", "C"], 2], "expected": 7},
+  {"args": [["A", "A", "A", "A", "A", "A", "B", "C", "D", "E", "F", "G"], 2], "expected": 16},
+  {"args": [["A", "A", "A", "B", "B", "B", "C", "C", "C", "D"], 2], "expected": 10}],
+"decode-ways": [
+  {"args": ["2101"], "expected": 1},
+  {"args": ["1123"], "expected": 5},
+  {"args": ["301"], "expected": 0},
+  {"args": ["20"], "expected": 1},
+  {"args": ["26"], "expected": 2},
+  {"args": ["0"], "expected": 0},
+  {"args": ["261"], "expected": 2},
+  {"args": ["2611"], "expected": 4}],
+"lemonade-change": [
+  {"args": [[5, 5, 10, 20, 5, 20]], "expected": false},
+  {"args": [[5, 5, 10, 10, 5, 20, 5, 10, 5, 5]], "expected": true},
+  {"args": [[5, 5, 5, 5, 20, 20]], "expected": false}],
+"meeting-rooms-ii": [
+  {"args": [[[1, 10], [2, 7], [3, 19], [8, 12], [10, 20], [11, 30]]], "expected": 4},
+  {"args": [[[5, 8], [6, 8]]], "expected": 2},
+  {"args": [[[13, 15], [1, 13]]], "expected": 1}],
+"reverse-integer": [
+  {"args": [1463847412], "expected": 2147483641},
+  {"args": [-1], "expected": -1},
+  {"args": [7], "expected": 7},
+  {"args": [2147483647], "expected": 0},
+  {"args": [-2147483648], "expected": 0},
+  {"args": [10], "expected": 1}],
+"roman-to-integer": [
+  {"args": ["XLIX"], "expected": 49},
+  {"args": ["CDXLIV"], "expected": 444},
+  {"args": ["DCXXI"], "expected": 621},
+  {"args": ["MDCLXVI"], "expected": 1666}],
+"validate-binary-search-tree": [
+  {"args": [[2, 2]], "expected": false},
+  {"args": [[2, null, 2]], "expected": false},
+  {"args": [[5, 3, 8, 1, 6]], "expected": false},
+  {"args": [[3, 1, 5, 0, 2, 4, 6]], "expected": true}],
+"k-closest-points-to-origin": [
+  {"args": [[[-5, 0], [1, 1]], 1], "expected": [[1, 1]]},
+  {"args": [[[0, -5], [1, 1]], 1], "expected": [[1, 1]]},
+  {"args": [[[4, 4], [0, 5]], 1], "expected": [[0, 5]]}],
+"network-delay-time": [
+  {"args": [[[1, 2, 1], [2, 1, 3]], 2, 2], "expected": 3},
+  {"args": [[[1, 2, 5], [1, 3, 1], [3, 2, 1]], 3, 1], "expected": 2}],
+"find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree": [
+  {"args": [4, [[0, 1, 1], [1, 2, 2], [2, 3, 3], [0, 3, 4], [0, 2, 2]]], "expected": [[0, 2], [1, 4]]},
+  {"args": [3, [[0, 1, 1], [1, 2, 1], [0, 2, 1]]], "expected": [[], [0, 1, 2]]}],
+"lfu-cache": [
+  {"args": [["LFUCache", "put", "put", "put", "get", "get", "put", "get", "put", "get", "get", "get", "get"], [[3], [1, 1], [2, 2], [3, 3], [1], [2], [4, 4], [3], [5, 5], [4], [1], [5], [2]]], "expected": [null, null, null, null, 1, 2, null, -1, null, -1, 1, 5, 2]},
+  {"args": [["LFUCache", "put", "put", "put", "put", "get", "get"], [[2], [3, 1], [2, 1], [2, 2], [4, 4], [2], [3]]], "expected": [null, null, null, null, null, 2, -1]}],
+"maximum-frequency-stack": [
+  {"args": [["FreqStack", "push", "push", "push", "push", "push", "push", "pop", "push", "pop", "push", "pop", "push", "pop", "push", "pop", "pop"], [[], [4], [0], [9], [3], [4], [2], [], [6], [], [1], [], [1], [], [4], [], []]], "expected": [null, null, null, null, null, null, null, 4, null, 6, null, 1, null, 1, null, 4, 2]}],
+"implement-trie-prefix-tree": [
+  {"args": [["Trie", "insert", "search", "startsWith", "startsWith", "insert", "search", "search"], [[], ["ab"], ["abc"], ["abc"], ["b"], ["abc"], ["abc"], ["ab"]]], "expected": [null, null, false, false, false, null, true, true]}],
+"binary-search": [
+  {"args": [[1, 3], 9], "expected": -1},
+  {"args": [[1], 2], "expected": -1}]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Longest Quiet Streak",
+  "topic": "Arrays & Hashing",
+  "difficulty": "Easy",
+  "signature": "longestQuiet(levels: List[int], limit: int) -> int",
+  "statement": "A sensor records one noise level per minute in `levels`. A minute is quiet if its level is **at most** `limit`.\n\nReturn the length of the longest run of quiet minutes in a row.\n\n**Constraints**\n- `0 <= levels.length <= 10^5`\n- `0 <= levels[i], limit <= 200`",
+  "solution": "class Solution:\n    def longestQuiet(self, levels, limit):\n        best = run = 0\n        for level in levels:\n            run = run + 1 if level <= limit else 0\n            best = max(best, run)\n        return best\n",
+  "tests": [
+    {"args": [[30, 45, 80, 20, 25, 40], 50], "expected": 3},
+    {"args": [[90, 95], 50], "expected": 0},
+    {"args": [[50, 50, 51], 50], "expected": 2},
+    {"args": [[], 50], "expected": 0},
+    {"args": [[10], 50], "expected": 1},
+    {"args": [[10, 20, 30, 99], 50], "expected": 3}
+  ]
+}

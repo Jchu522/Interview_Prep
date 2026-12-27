@@ -1,0 +1,13 @@
+# Your own progress, code, chats, interview results and settings
+data/
+config.json
+
+__pycache__/
+*.pyc
+*.tmp
+.env
+.venv/
+.claude/
+.vscode/
+.idea/
+.DS_Store

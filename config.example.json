@@ -1,0 +1,7 @@
+{
+  "port": 8765,
+  "ai": "openai-compatible",
+  "base_url": "http://localhost:11434/v1",
+  "models": ["your-model-name"],
+  "api_key_env": ""
+}

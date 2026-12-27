@@ -1,0 +1,204 @@
+{
+ "shipping-cost/3": [
+  [
+   "raises(ValueError, lambda: quote([{'weight': 0, 'qty': 1, 'price': 5}], 'local'))",
+   true
+  ],
+  [
+   "raises(ValueError, lambda: quote([{'weight': 0, 'qty': 1, 'price': 5}, {'weight': 1, 'qty': 1, 'price': 5}], 'local'))",
+   true
+  ]
+ ],
+ "triplet-draw/2": [
+  [
+   "find_triplets(['GS2', 'RC1', 'BT3', 'RS1', 'RT1'])",
+   [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     1,
+     3,
+     4
+    ]
+   ]
+  ]
+ ],
+ "triplet-draw/3": [
+  [
+   "play(['RC1', 'RC2', 'GS1', 'RC3', 'GC1', 'BC1'], 3)",
+   {
+    "triplets": [
+     [
+      "RC1",
+      "RC2",
+      "RC3"
+     ]
+    ],
+    "left": [
+     "GS1",
+     "GC1",
+     "BC1"
+    ]
+   }
+  ],
+  [
+   "play(['GS1', 'RC1', 'RC2', 'BT2', 'RC3', 'GC1', 'BC1'], 5)",
+   {
+    "triplets": [
+     [
+      "GS1",
+      "BT2",
+      "RC3"
+     ],
+     [
+      "RC1",
+      "GC1",
+      "BC1"
+     ]
+    ],
+    "left": [
+     "RC2"
+    ]
+   }
+  ],
+  [
+   "play(['RC1', 'GC1', 'GC2', 'GC3', 'BC1'], 4)",
+   {
+    "triplets": [
+     [
+      "GC1",
+      "GC2",
+      "GC3"
+     ]
+    ],
+    "left": [
+     "RC1",
+     "BC1"
+    ]
+   }
+  ]
+ ],
+ "word-reveal/1": [
+  [
+   "score('cat', 'tca')",
+   "YYY"
+  ],
+  [
+   "score('abca', 'aaaa')",
+   "G--G"
+  ],
+  [
+   "score('aabb', 'bbaa')",
+   "YYYY"
+  ]
+ ],
+ "fraud-rules/1": [
+  [
+   "FraudChecker().check({'id': 1, 'card': 'x', 'amount': 1, 'time': 0, 'country': 'US'})",
+   []
+  ]
+ ],
+ "fraud-rules/2": [
+  [
+   "c = FraudChecker()\nc.check({'id': 1, 'card': 'x', 'amount': 5, 'time': 10000, 'country': 'US'}), c.check({'id': 2, 'card': 'x', 'amount': 5, 'time': 10100, 'country': 'FR'}), c.check({'id': 3, 'card': 'x', 'amount': 5, 'time': 13700, 'country': 'US'})",
+   [
+    [],
+    [
+     "travel"
+    ],
+    []
+   ]
+  ]
+ ],
+ "scheduled-banking-ledger/1": [
+  [
+   "b = Ledger()\nb.open(1, 'a'); b.open(1, 'b'); b.deposit(1, 'a', 50)\nb.transfer(2, 'a', 'b', 50), b.transfer(3, 'b', 'a', 51)",
+   [
+    true,
+    false
+   ]
+  ]
+ ],
+ "build-system/2": [
+  [
+   "def msg(f):\n    try: f()\n    except BuildError as e: return str(e)\nmsg(lambda: build_order({'b': ['a'], 'a': ['b']}, 'b')).count('->')",
+   2
+  ]
+ ],
+ "build-system/3": [
+  [
+   "build_time({'g': ['a', 'b', 'c', 'd'], 'a': [], 'b': [], 'c': [], 'd': []}, 'g', {'g': 1, 'a': 4, 'b': 1, 'c': 2, 'd': 3}, 2)",
+   7
+  ]
+ ],
+ "word-bag-maximizer/1": [
+  [
+   "best_word('qzab', ['q', 'ab'], {'a': 1})",
+   "ab"
+  ],
+  [
+   "best_word('aqq', ['a', 'qq'], {'a': 1})",
+   "a"
+  ]
+ ],
+ "word-bag-maximizer/3": [
+  [
+   "best_score('aab', ['ab', 'ba', 'a'], {'a': 1, 'b': 1})",
+   3
+  ],
+  [
+   "best_score('abab', ['ab', 'ba', 'abab'], {'a': 1, 'b': 1})",
+   4
+  ],
+  [
+   "best_score('ab', ['a', 'ab'], {'a': 3})",
+   3
+  ],
+  [
+   "best_score('abab', ['ab'], {'a': 1, 'b': 1})",
+   2
+  ]
+ ],
+ "kitchen-rush/3": [
+  [
+   "cooks_needed([{'id': i, 'time': 0, 'minutes': 1, 'due': 1} for i in 'abc'], 2)",
+   -1
+  ],
+  [
+   "cooks_needed([{'id': i, 'time': 0, 'minutes': 1, 'due': 1} for i in 'abc'], 3)",
+   3
+  ]
+ ],
+ "payment-webhooks/1": [
+  [
+   "WebhookHandler().handle('{\"id\": \"e1\", \"payment\": \"p1\", \"type\": \"created\", \"seq\": 1}')",
+   200
+  ]
+ ],
+ "payment-webhooks/2": [
+  [
+   "h = WebhookHandler()\nh.handle('{\"id\": \"e1\", \"payment\": \"p1\", \"type\": \"paid\", \"seq\": 1}'), h.handle(event('f', 'p1', 'failed', 2, 70)), h.paid_total()",
+   [
+    200,
+    200,
+    0
+   ]
+  ],
+  [
+   "h = WebhookHandler()\nh.handle(event('e1', 'p1', 'paid', 1, 70)); h.handle(event('e2', 'p1', 'failed', 1, 70))\nh.status('p1')",
+   "failed"
+  ]
+ ],
+ "money-dashboard/3": [
+  [
+   "s = Services(); t = [5000]; d = Dashboard(s, lambda: t[0])\nd.load('ann'); t[0] = 5029; d.load('ann'); a = len(s.calls); t[0] = 5030; d.load('ann')\na, len(s.calls)",
+   [
+    4,
+    7
+   ]
+  ]
+ ]
+}
